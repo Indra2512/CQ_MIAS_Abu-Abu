@@ -20,7 +20,11 @@ namespace PraktikumADO
             InitializeComponent();
         }
 
-        
+        private void Koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=MONO\\MONO_INDRA;Initial Catalog=DBAkademikADO;Integrated Security=True");
+        }
         private void label1_Click(object sender, EventArgs e)
         {
 
