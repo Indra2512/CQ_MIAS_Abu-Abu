@@ -107,6 +107,19 @@ namespace PraktikumADO
                 int jumlah = (int)cmd.ExecuteScalar();
                 txtHasil.Text = jumlah.ToString();
                 conn.Close();
-
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+
+        private void btnHitungDosen_Click(object sender, EventArgs e)
+        {
+            Koneksi();
+            conn.Open();
+
+            string query = "SELECT COUNT(*) FROM Dosen";
+            
+        }
 }
