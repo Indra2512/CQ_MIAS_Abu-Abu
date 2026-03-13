@@ -89,7 +89,12 @@ namespace PraktikumADO
                 MessageBox.Show("Jumlah baris terpengaruh : " + hasil);
                 conn.Close();
             }
-            
-        }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+
+
+}
     }
 }
