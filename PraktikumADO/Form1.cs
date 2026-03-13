@@ -133,6 +133,9 @@ namespace PraktikumADO
                 Koneksi();
                 conn.Open();
 
+                string query = "UPDATE Matakuliah SET SKS = WHERE KodeMK= 'IF210101'";
+                cmd = new SqlCommand(query, conn);
+                
             }
 
         }
