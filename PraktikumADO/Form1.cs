@@ -159,4 +159,10 @@ namespace PraktikumADO
                 MessageBox.Show("Data Program Studi berhasil ditambahkan");
                 conn.Close();
             }
-}
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+    }
+}   
