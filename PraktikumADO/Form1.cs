@@ -139,6 +139,10 @@ namespace PraktikumADO
                 MessageBox.Show("SKS Berhasil diupdate. baris terpengaruh : " + hasil);
                 conn.Close();
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
 
         }
     }
