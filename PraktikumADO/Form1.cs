@@ -135,7 +135,9 @@ namespace PraktikumADO
 
                 string query = "UPDATE Matakuliah SET SKS = WHERE KodeMK= 'IF210101'";
                 cmd = new SqlCommand(query, conn);
-                
+                int hasil = cmd.ExecuteNonQuery();
+                MessageBox.Show("SKS Berhasil diupdate. baris terpengaruh : " + hasil);
+                conn.Close();
             }
 
         }
